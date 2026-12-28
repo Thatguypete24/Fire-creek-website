@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fire Creek Services</title>
+<meta name="claude:search" content="A one-page business website for a pipeline and industrial piping services company and its weld tracking app. It shows a dusk oil-field illustration with a phone running the app, a blueprint-style exploded drawing of a weld with its records, an exploded stack of the system layers, tech specs, the app features with demo screenshots, how setup works, the owner's field background, other services, and call or email buttons. Also called a company homepage or landing page.">
+<meta name="description" content="Fire Creek Services LLC: weld and material tracking for pipeline, industrial piping and fabrication contractors, plus rig welding.">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#11161c;--panel:#1a2129;--ink:#eef1f4;--muted:#a3adb8;--line:#2c3640;--fire:#ef7b35;--ember:#ffb15c;--steel:#5fb0e6;--cream:#f7f4e8}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:var(--ember)}
+h1,h2,h3{font-family:"Barlow Condensed","Arial Narrow",Arial,sans-serif;font-weight:700;line-height:1.05;margin:0}
+h1{font-size:clamp(40px,6vw,64px)}
+h2{font-size:clamp(32px,4vw,48px);margin-bottom:14px}
+h3{font-size:24px;margin-bottom:6px}
+p{margin:0 0 12px}
+.band{padding:clamp(48px,7vw,96px) max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.lead{font-size:18px;color:var(--muted);max-width:62ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:10px 22px;border-radius:10px;font-weight:600;text-decoration:none;font-size:17px}
+.btn.fire{background:var(--fire);color:#1a0e06}.btn.fire:hover{background:var(--ember)}
+.btn.ghost{border:1.5px solid #ffffff55;color:var(--ink)}.btn.ghost:hover{border-color:var(--ink)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--steel);outline-offset:3px}
+
+/* nav */
+nav{position:sticky;top:0;z-index:5;background:#0b0f14ee;backdrop-filter:blur(8px);border-bottom:1px solid #ffffff14}
+nav .in{display:flex;align-items:center;gap:20px;padding:8px max(5vw,16px);max-width:none}
+nav .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);margin-right:auto}
+nav .brand img{height:44px;width:auto}
+nav .brand b{font-family:"Barlow Condensed",sans-serif;font-size:22px;letter-spacing:.02em}
+nav .links{display:flex;gap:18px}
+nav .links a{color:var(--muted);text-decoration:none;font-weight:500}nav .links a:hover{color:var(--ink)}
+nav .btn{min-height:42px;padding:6px 16px;font-size:15px}
+@media(max-width:760px){nav .links{display:none}nav .brand b{display:none}}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(180deg,#0b1220 0%,#1f1d33 30%,#5e3131 52%,#c9683a 64%,#f0a560 70%,#f0a560 100%);min-height:min(88vh,820px);display:flex;align-items:center}
+.hero svg.scene{position:absolute;inset:auto 0 0 0;width:100%;height:58%;}
+.hero .photo{position:absolute;inset:0;background:url(hero_photo.webp) 0% 40%/135% auto no-repeat}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0b1220ee 0%,#0b1220c0 30%,#0b122040 50%,#0b122000 58%),linear-gradient(0deg,#11161c 0%,#11161c00 18%);pointer-events:none}
+@media(max-width:760px){.hero::after{background:linear-gradient(180deg,#0b1220e6 0%,#0b1220b8 55%,#0b122066 80%,#11161c 100%)}.hero .photo{background-position:42% 50%;background-size:cover}}
+.hero .in{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:40px;align-items:center;padding:clamp(40px,6vw,80px) max(5vw,16px) clamp(60px,8vw,110px);width:100%}
+.hero .logo{width:min(300px,70%);margin-bottom:18px;filter:drop-shadow(0 6px 24px #0008)}
+.hero h1{text-shadow:0 2px 30px #0009}
+.hero .lead{color:#e9e2d8;margin:16px 0 26px;text-shadow:0 1px 12px #000a}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px}
+.phone{justify-self:center;width:min(270px,70vw);aspect-ratio:9/18.6;border-radius:38px;padding:36px 11px 12px;background:linear-gradient(145deg,#3a4552,#12171d);box-shadow:0 30px 80px #000c,inset 0 0 0 2px #556170;position:relative;transform:rotate(3deg)}
+.phone::before{content:"";position:absolute;top:12px;left:50%;width:70px;height:18px;margin-left:-35px;border-radius:12px;background:#0b0f14;z-index:2}
+.phone img{width:100%;height:100%;object-fit:cover;object-position:top;border-radius:6px 6px 26px 26px}
+@media(max-width:820px){.hero .in{grid-template-columns:minmax(0,1fr)}.phone{width:min(230px,62vw)}}
+
+/* problems */
+.pain{background:var(--cream);color:#1d1a16}
+.pain .grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:40px;align-items:start}
+.pain ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.pain li{background:#fff;border-radius:12px;padding:14px 18px 14px 50px;position:relative;font-size:17px;box-shadow:0 1px 0 #0000000f}
+.pain li::before{content:"";position:absolute;left:18px;top:19px;width:16px;height:16px;border-radius:50%;background:radial-gradient(circle at 40% 40%,var(--ember),var(--fire) 60%,#b8461a)}
+.pain .lead{color:#55504a}
+@media(max-width:820px){.pain .grid{grid-template-columns:minmax(0,1fr)}}
+
+/* features */
+.feat .shot{border-radius:14px;border:1px solid var(--line);box-shadow:0 20px 60px #0008;margin:28px 0 8px}
+.feat .cap{color:var(--muted);font-size:14px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:18px;margin-top:34px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px}
+.card .ico{width:44px;height:44px;border-radius:12px;background:#ef7b3522;display:grid;place-items:center;margin-bottom:12px}
+.card .ico svg{width:26px;height:26px;stroke:var(--ember);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.card p{color:var(--muted);margin:0;font-size:15.5px}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:center;margin-top:56px}
+.pair img{border-radius:14px;border:1px solid var(--line);box-shadow:0 20px 60px #0008}
+@media(max-width:820px){.pair{grid-template-columns:minmax(0,1fr)}}
+
+/* steps */
+.steps{background:linear-gradient(180deg,#151b22,#11161c)}
+.steps ol{list-style:none;margin:30px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;counter-reset:s}
+.steps li{position:relative;padding:58px 18px 0 0;counter-increment:s}
+.steps li::before{content:counter(s);position:absolute;top:0;left:0;width:40px;height:40px;border-radius:50%;background:var(--fire);color:#1a0e06;font:700 22px/40px "Barlow Condensed",sans-serif;text-align:center}
+.steps li::after{content:"";position:absolute;top:20px;left:48px;right:8px;height:2px;background:linear-gradient(90deg,var(--fire),#ef7b3500)}
+.steps li:last-child::after{display:none}
+.steps li p{color:var(--muted);font-size:15.5px}
+@media(max-width:820px){.steps ol{grid-template-columns:minmax(0,1fr) minmax(0,1fr);row-gap:28px}}
+@media(max-width:480px){.steps ol{grid-template-columns:minmax(0,1fr)}.steps li::after{display:none}}
+
+/* about */
+.field{padding-top:0}.field .ph{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:26px}
+.field figure{margin:0;position:relative;border-radius:14px;overflow:hidden;border:1px solid var(--line);aspect-ratio:4/5;background:#0c1117}
+.field img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.field figure:hover img{transform:scale(1.04)}
+.field figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 16px 14px;background:linear-gradient(0deg,#0b1220e6,#0b122000);font-family:"IBM Plex Mono",ui-monospace,Consolas,monospace;font-size:13px;letter-spacing:.04em;color:#dfe7ee}
+.field figcaption b{color:var(--ember);font-weight:600;margin-right:8px}
+@media(max-width:760px){.field .ph{grid-template-columns:minmax(0,1fr)}.field figure{aspect-ratio:4/3}}
+@media(prefers-reduced-motion:reduce){.field img{transition:none}}
+.about .grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:44px;align-items:center}
+.facts{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+.fact{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}
+.fact b{display:block;font:700 42px/1 "Barlow Condensed",sans-serif;color:var(--ember)}
+.fact span{color:var(--muted);font-size:14.5px}
+@media(max-width:820px){.about .grid{grid-template-columns:minmax(0,1fr)}}
+
+/* services */
+.svc{background:var(--cream);color:#1d1a16}
+.svc .cards .card{background:#fff;border-color:#e6dfd0}
+.svc .card p{color:#55504a}
+.svc .lead{color:#55504a}
+
+/* contact */
+.contact{background:radial-gradient(120% 140% at 80% 120%,#e0763a 0%,#7a3a2c 35%,#11161c 75%);text-align:center}
+.contact .lead{margin:0 auto 26px;color:#ddd4c8}
+.contact .cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.contact .plain{margin-top:18px;color:#ddd4c8;font-size:15px}
+footer{padding:26px max(5vw,16px);color:var(--muted);font-size:14px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+/* blueprint sections */
+.bp{background-color:#0c1117;background-image:linear-gradient(#5fb0e612 1px,transparent 1px),linear-gradient(90deg,#5fb0e612 1px,transparent 1px),linear-gradient(#5fb0e608 1px,transparent 1px),linear-gradient(90deg,#5fb0e608 1px,transparent 1px);background-size:160px 160px,160px 160px,32px 32px,32px 32px;border-block:1px solid #5fb0e622}
+.bp .lead{color:#b9c4cf}
+.mono{font-family:"IBM Plex Mono",ui-monospace,Consolas,monospace}
+.diagram{width:100%;height:auto;margin-top:26px;overflow:visible}
+.diagram text{font-family:"IBM Plex Mono",ui-monospace,Consolas,monospace;fill:#dfe7ee}
+.diagram .k{fill:#7f8d9a;font-size:13px}.diagram .v{font-size:19px;font-weight:600}.diagram .v.ok{fill:#5cc98a}.diagram .v.f{fill:var(--ember)}
+.diagram .ld{stroke:#5fb0e6;stroke-width:1.3;fill:none}.diagram .dot{fill:#5fb0e6}
+.diagram .dim{stroke:#5fb0e655;stroke-width:1;fill:none}
+.part{transition:transform 1.1s cubic-bezier(.2,.7,.2,1)}
+.exploded .pa{transform:translateX(-34px)}.exploded .pb{transform:translateX(34px)}.exploded .qa{transform:translateY(-26px)}.exploded .qb{transform:translateY(26px)}
+.stack .plate{transition:transform 1s cubic-bezier(.2,.7,.2,1)}
+.exploded .p1{transform:translateY(-36px)}.exploded .p2{transform:translateY(-18px)}.exploded .p4{transform:translateY(18px)}.exploded .p5{transform:translateY(36px)}
+.legend{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:12px;margin-top:22px}
+.legend div{border-left:2px solid var(--steel);padding:2px 0 2px 12px;color:var(--muted);font-size:15px}.legend b{display:block;color:var(--ink);font-weight:600}
+.specs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 48px;margin-top:28px}
+.spec{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:18px;padding:20px 0;border-top:1px solid var(--line)}
+.spec h3{font-size:22px;color:var(--ember)}.spec p{margin:0;color:#c9d2db;font-size:15.5px}.spec p b{color:var(--ink);font-weight:600}
+@media(max-width:820px){.specs{grid-template-columns:minmax(0,1fr)}.spec{grid-template-columns:minmax(0,1fr);gap:6px}}
+@media(max-width:700px){.diagram.wide{display:none}.diagram.tall{display:block!important}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.part,.stack .plate{transition:none}}
+</style>
+</head>
+<body>
+
+<nav><div class="in">
+  <a class="brand" href="#top"><img src="logo.webp" alt="Fire Creek Services"><b>Fire Creek Services</b></a>
+  <div class="links"><a href="#anatomy">Anatomy</a><a href="#tracking">Weld tracking</a><a href="#specs">Specs</a><a href="#how">How it works</a><a href="#about">About</a><a href="#services">Services</a></div>
+  <a class="btn fire" href="#contact">Talk to Gabe</a>
+</div></nav>
+
+<header class="hero" id="top">
+  <div class="photo" role="img" aria-label="A Fire Creek welder on a pipe rack, welding a tee at dusk"></div>
+  <div class="in">
+    <div>
+      <img class="logo" src="logo.webp" alt="Fire Creek Services">
+      <h1>Get your welds and material off paper</h1>
+      <p class="lead">Fire Creek Weld Tracking keeps every weld, welder, heat number and X-ray result on your crew's phones, from the first root pass to the turnover package. Built by a weld superintendent, for pipeline, industrial piping and fabrication contractors.</p>
+      <div class="cta"><a class="btn fire" href="tel:+15759977738">Call 575-997-7738</a><a class="btn ghost" href="#tracking">See what it does</a></div>
+    </div>
+    <div class="phone"><img src="phone.webp" alt="The app on a phone: logging a weld with the welder stencil and heat numbers"></div>
+  </div>
+</header>
+
+<section class="band bp" id="anatomy"><div class="in">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+      <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6c7a88"/><stop offset=".28" stop-color="#c9d3dc"/><stop offset=".55" stop-color="#7d8a97"/><stop offset="1" stop-color="#2b333c"/></linearGradient>
+      <linearGradient id="face" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9aa7b4"/><stop offset="1" stop-color="#46515c"/></linearGradient>
+      <linearGradient id="bead" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd38a"/><stop offset=".5" stop-color="#ef7b35"/><stop offset="1" stop-color="#8a3414"/></linearGradient>
+      <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ef7b35" stop-opacity=".55"/><stop offset="1" stop-color="#ef7b35" stop-opacity="0"/></radialGradient>
+    </defs></svg>
+  <h2>Anatomy of a weld</h2>
+  <p class="lead">Every joint on your job carries its whole story: who welded it, the heats on both sides, the X-ray report and the result, tied to its spot on the ISO. Here's one weld from a demo job, taken apart.</p>
+  <svg class="diagram wide xp" viewBox="0 0 1200 600" role="img" aria-label="Exploded drawing of a 12 inch butt weld between two pipe sections, with the data the app keeps on each part">
+    
+    <path class="dim" d="M60 300 H1140" stroke-dasharray="14 6 3 6"/>
+    <path class="dim" d="M150 450 V476 M480 450 V476 M150 466 H480"/><text x="315" y="494" class="k" text-anchor="middle">PIPE · SIDE 1</text>
+    <path class="dim" d="M720 450 V476 M1050 450 V476 M720 466 H1050"/><text x="885" y="494" class="k" text-anchor="middle">PIPE · SIDE 2</text>
+    <g class="part pa">
+      <ellipse cx="150" cy="300" rx="38" ry="110" fill="#2b333c"/>
+      <rect x="150" y="190" width="330" height="220" fill="url(#steel)"/>
+      <ellipse cx="480" cy="300" rx="38" ry="110" fill="url(#face)"/>
+      <ellipse cx="480" cy="300" rx="29" ry="86" fill="#0c1117"/>
+      <path d="M150 210 H480" stroke="#ffffff30" stroke-width="3"/>
+    </g>
+    <g class="part pb">
+      <rect x="720" y="190" width="330" height="220" fill="url(#steel)"/>
+      <ellipse cx="1050" cy="300" rx="38" ry="110" fill="url(#face)"/>
+      <ellipse cx="1050" cy="300" rx="29" ry="86" fill="#141a21"/>
+      <ellipse cx="720" cy="300" rx="38" ry="110" fill="url(#face)"/>
+      <ellipse cx="720" cy="300" rx="29" ry="86" fill="#0c1117"/>
+      <path d="M720 210 H1050" stroke="#ffffff30" stroke-width="3"/>
+    </g>
+    <ellipse cx="600" cy="300" rx="120" ry="170" fill="url(#glow)"/>
+    <ellipse cx="600" cy="300" rx="42" ry="118" fill="none" stroke="url(#bead)" stroke-width="20"/>
+    <ellipse cx="600" cy="300" rx="42" ry="118" fill="none" stroke="#fff3" stroke-width="2" stroke-dasharray="3 7"/>
+    <!-- callouts -->
+    <g><circle class="dot" cx="300" cy="192" r="5"/><path class="ld" d="M300 192 V100 H230"/><text x="60" y="92" class="k">HEAT # · SIDE 1</text><text x="60" y="114" class="v">H65-9497</text></g>
+    <g><circle class="dot" cx="600" cy="184" r="5"/><path class="ld" d="M600 184 V128"/><text x="600" y="92" class="k" text-anchor="middle">WELD</text><text x="600" y="114" class="v f" text-anchor="middle">PA-012 · BW · 12" STD · 40 in.</text></g>
+    <g><circle class="dot" cx="1050" cy="194" r="5"/><path class="ld" d="M1050 194 V128"/><text x="1140" y="92" class="k" text-anchor="end">ISO · SHEET</text><text x="1140" y="114" class="v" text-anchor="end">12-HD-401 · sht 01</text></g>
+    <g><circle class="dot" cx="576" cy="410" r="5"/><path class="ld" d="M576 410 L540 540 H560"/><text x="560" y="552" class="k" text-anchor="end">X-RAY</text><text x="560" y="574" class="v ok" text-anchor="end">RT-1127 · Accept</text></g>
+    <g><circle class="dot" cx="636" cy="400" r="5"/><path class="ld" d="M636 400 L660 540 H640"/><text x="640" y="552" class="k">WELDER · DATE</text><text x="640" y="574" class="v">TC3310 · 11/28/26</text></g>
+    <g><circle class="dot" cx="960" cy="408" r="5"/><path class="ld" d="M960 408 V540 H1140"/><text x="1140" y="552" class="k" text-anchor="end">HEAT # · SIDE 2</text><text x="1140" y="574" class="v" text-anchor="end">H22-6681</text></g>
+  </svg>
+  <svg class="diagram tall xp" viewBox="0 0 400 760" style="display:none" role="img" aria-label="Exploded drawing of weld PA-012 between two pipe sections, with the data the app keeps on each part">
+    <path class="dim" d="M130 40 V720" stroke-dasharray="14 6 3 6"/>
+    <g class="part qa"><ellipse cx="130" cy="80" rx="80" ry="24" fill="#2b333c"/><rect x="50" y="80" width="160" height="170" fill="url(#steel)"/><ellipse cx="130" cy="250" rx="80" ry="24" fill="url(#face)"/><ellipse cx="130" cy="250" rx="62" ry="18" fill="#0c1117"/></g>
+    <ellipse cx="130" cy="380" rx="130" ry="80" fill="url(#glow)"/>
+    <ellipse cx="130" cy="380" rx="86" ry="28" fill="none" stroke="url(#bead)" stroke-width="16"/>
+    <g class="part qb"><rect x="50" y="510" width="160" height="170" fill="url(#steel)"/><ellipse cx="130" cy="510" rx="80" ry="24" fill="url(#face)"/><ellipse cx="130" cy="510" rx="62" ry="18" fill="#0c1117"/><ellipse cx="130" cy="680" rx="80" ry="24" fill="url(#face)"/><ellipse cx="130" cy="680" rx="62" ry="18" fill="#141a21"/></g>
+    <g style="font-size:15px">
+    <circle class="dot" cx="210" cy="140" r="4"/><path class="ld" d="M210 140 H236"/><text x="242" y="128" class="k" style="font-size:11px">HEAT # · SIDE 1</text><text x="242" y="148" class="v" style="font-size:15px">H65-9497</text>
+    <circle class="dot" cx="210" cy="200" r="4"/><path class="ld" d="M210 200 H236"/><text x="242" y="192" class="k" style="font-size:11px">ISO · SHEET</text><text x="242" y="212" class="v" style="font-size:15px">12-HD-401 · 01</text>
+    <circle class="dot" cx="216" cy="372" r="4"/><path class="ld" d="M216 372 L236 340"/><text x="242" y="318" class="k" style="font-size:11px">WELD</text><text x="242" y="338" class="v f" style="font-size:15px">PA-012 · BW</text><text x="242" y="358" class="v f" style="font-size:15px">12" STD · 40 in.</text>
+    <circle class="dot" cx="200" cy="398" r="4"/><path class="ld" d="M200 398 L236 420"/><text x="242" y="414" class="k" style="font-size:11px">WELDER · DATE</text><text x="242" y="434" class="v" style="font-size:15px">TC3310 · 11/28/26</text>
+    <circle class="dot" cx="150" cy="408" r="4"/><path class="ld" d="M150 408 L236 470"/><text x="242" y="466" class="k" style="font-size:11px">X-RAY</text><text x="242" y="486" class="v ok" style="font-size:15px">RT-1127 · Accept</text>
+    <circle class="dot" cx="210" cy="600" r="4"/><path class="ld" d="M210 600 H236"/><text x="242" y="592" class="k" style="font-size:11px">HEAT # · SIDE 2</text><text x="242" y="612" class="v" style="font-size:15px">H22-6681</text>
+    </g>
+  </svg>
+  <div class="legend">
+    <div><b>Weld ID, type, size, weld inches</b>From the ISO. PA-012 is a 12" butt weld worth 40 weld inches.</div>
+    <div><b>Welder and date</b>Logged from the field the day it's welded, and counted toward that welder's footage.</div>
+    <div><b>Heat numbers, both sides</b>Traced back to the packing slip the pipe came in on.</div>
+    <div><b>X-ray report and result</b>Read from the X-ray company's report and checked before it saves.</div>
+    <div><b>ISO sheet</b>Where the joint sits, so the turnover package can tag it on the drawing.</div>
+  </div>
+  <p class="cap" style="color:var(--muted);font-size:14px;margin-top:14px">Weld PA-012 is from the Fire Creek demo job. Sample data.</p>
+</div></section>
+<section class="band pain"><div class="in grid">
+  <div><h2>Sound familiar?</h2><p class="lead">Most crews run on clipboards and a spreadsheet nobody trusts. That's fine until the inspector asks who welded a joint, or turnover is due.</p></div>
+  <ul>
+    <li>Pipe and fittings go missing, and nobody knows where they ended up.</li>
+    <li>Heat numbers live on scraps of paper or in someone's truck.</li>
+    <li>Finding who welded a joint, and when, means digging through logs.</li>
+    <li>The Excel sheet is out of date, and every foreman has a different copy.</li>
+    <li>Turnover paperwork turns into a scramble at the end of the job.</li>
+  </ul>
+</div></section>
+
+<section class="band feat" id="tracking"><div class="in">
+  <h2>Everything about every weld, in one place</h2>
+  <p class="lead">Foremen log welds from the field in seconds. Supervisors and managers see the same live numbers from anywhere, and the paperwork builds itself as the job goes.</p>
+  <img class="shot" src="map.webp" alt="The weld map: welds on the ISOs, weld inches, welds logged, and progress bars for each area">
+  <p class="cap">The weld map on a demo job: progress by area at a glance. Sample data.</p>
+  <div class="cards" id="featCards"></div>
+  <div class="pair">
+    <div><h3>A turnover package your client can click through</h3><p class="lead">One button builds the whole package: a summary cover, every ISO drawing with color-coded weld tags, and a record page for each weld. Click a tag and it jumps to that weld's welder, date, heat numbers, NDE report and result.</p></div>
+    <img src="turnover.webp" alt="Turnover package cover with welds, accepted, rejects and progress by area">
+  </div>
+  <div class="pair">
+    <img src="xray.webp" alt="X-ray tab showing welds made, X-rays required, X-rayed and still needed, with the Read an X-ray report box">
+    <div><h3>X-ray tracking that keeps up</h3><p class="lead">The app works out which welders still owe shots each day. Snap a photo of the X-ray company's report and it reads the results and lines them up with your welds, for you to check and save.</p></div>
+  </div>
+</div></section>
+
+<section class="band bp" id="system"><div class="in">
+  <h2>Inside the system</h2>
+  <p class="lead">Five layers, each doing one job, so the crew in the field and the office always look at the same weld map.</p>
+  <svg class="diagram stack xp" viewBox="0 0 1180 660" role="img" aria-label="Exploded stack of five layers: field app, no-signal storage, company-walled cloud database, AI readers and turnover engine">
+    <defs><linearGradient id="pl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1f2a35"/><stop offset="1" stop-color="#121820"/></linearGradient></defs>
+    <g class="plate p5"><path d="M80.0 573.0 L300 648 L300 664 L80.0 589.0Z" fill="#0a0e13"/><path d="M300 648 L520.0 573.0 L520.0 589.0 L300 664Z" fill="#151c24"/><path d="M300 498 L520.0 573.0 L300 648 L80.0 573.0Z" fill="url(#pl)" stroke="#5cc98a" stroke-width="1.6"/><path d="M135.0 554.25 L355.0 629.25" stroke="#5cc98a22"/><path d="M190.0 535.5 L410.0 610.5" stroke="#5cc98a22"/><path d="M245.0 516.75 L465.0 591.75" stroke="#5cc98a22"/><path d="M245.0 629.25 L465.0 554.25" stroke="#5cc98a22"/><path d="M190.0 610.5 L410.0 535.5" stroke="#5cc98a22"/><path d="M135.0 591.75 L355.0 516.75" stroke="#5cc98a22"/>
+      <text x="300" y="579.0" text-anchor="middle" style="font-size:18px;font-weight:600;fill:#5cc98a">TURNOVER ENGINE</text>
+      <circle class="dot" cx="520.0" cy="573.0" r="4.5"/><path class="ld" d="M520.0 573.0 H590.0"/>
+      <text x="604.0" y="567.0" class="k">LAYER 5</text><text x="604.0" y="591.0" class="v" style="font-size:17px">Clickable weld-map PDF · Excel export</text></g>
+    <g class="plate p4"><path d="M80.0 461.0 L300 536 L300 552 L80.0 477.0Z" fill="#0a0e13"/><path d="M300 536 L520.0 461.0 L520.0 477.0 L300 552Z" fill="#151c24"/><path d="M300 386 L520.0 461.0 L300 536 L80.0 461.0Z" fill="url(#pl)" stroke="#ef7b35" stroke-width="1.6"/><path d="M135.0 442.25 L355.0 517.25" stroke="#ef7b3522"/><path d="M190.0 423.5 L410.0 498.5" stroke="#ef7b3522"/><path d="M245.0 404.75 L465.0 479.75" stroke="#ef7b3522"/><path d="M245.0 517.25 L465.0 442.25" stroke="#ef7b3522"/><path d="M190.0 498.5 L410.0 423.5" stroke="#ef7b3522"/><path d="M135.0 479.75 L355.0 404.75" stroke="#ef7b3522"/>
+      <text x="300" y="467.0" text-anchor="middle" style="font-size:18px;font-weight:600;fill:#ef7b35">AI READERS</text>
+      <circle class="dot" cx="520.0" cy="461.0" r="4.5"/><path class="ld" d="M520.0 461.0 H590.0"/>
+      <text x="604.0" y="455.0" class="k">LAYER 4</text><text x="604.0" y="479.0" class="v" style="font-size:17px">X-ray reports and packing slips, read from a photo</text></g>
+    <g class="plate p3"><path d="M80.0 349.0 L300 424 L300 440 L80.0 365.0Z" fill="#0a0e13"/><path d="M300 424 L520.0 349.0 L520.0 365.0 L300 440Z" fill="#151c24"/><path d="M300 274 L520.0 349.0 L300 424 L80.0 349.0Z" fill="url(#pl)" stroke="#5fb0e6" stroke-width="1.6"/><path d="M135.0 330.25 L355.0 405.25" stroke="#5fb0e622"/><path d="M190.0 311.5 L410.0 386.5" stroke="#5fb0e622"/><path d="M245.0 292.75 L465.0 367.75" stroke="#5fb0e622"/><path d="M245.0 405.25 L465.0 330.25" stroke="#5fb0e622"/><path d="M190.0 386.5 L410.0 311.5" stroke="#5fb0e622"/><path d="M135.0 367.75 L355.0 292.75" stroke="#5fb0e622"/>
+      <text x="300" y="355.0" text-anchor="middle" style="font-size:18px;font-weight:600;fill:#5fb0e6">CLOUD DATABASE</text>
+      <circle class="dot" cx="520.0" cy="349.0" r="4.5"/><path class="ld" d="M520.0 349.0 H590.0"/>
+      <text x="604.0" y="343.0" class="k">LAYER 3</text><text x="604.0" y="367.0" class="v" style="font-size:17px">Each company sealed off · 6 roles</text></g>
+    <g class="plate p2"><path d="M80.0 237.0 L300 312 L300 328 L80.0 253.0Z" fill="#0a0e13"/><path d="M300 312 L520.0 237.0 L520.0 253.0 L300 328Z" fill="#151c24"/><path d="M300 162 L520.0 237.0 L300 312 L80.0 237.0Z" fill="url(#pl)" stroke="#ffb15c" stroke-width="1.6"/><path d="M135.0 218.25 L355.0 293.25" stroke="#ffb15c22"/><path d="M190.0 199.5 L410.0 274.5" stroke="#ffb15c22"/><path d="M245.0 180.75 L465.0 255.75" stroke="#ffb15c22"/><path d="M245.0 293.25 L465.0 218.25" stroke="#ffb15c22"/><path d="M190.0 274.5 L410.0 199.5" stroke="#ffb15c22"/><path d="M135.0 255.75 L355.0 180.75" stroke="#ffb15c22"/>
+      <text x="300" y="243.0" text-anchor="middle" style="font-size:18px;font-weight:600;fill:#ffb15c">NO-SIGNAL STORAGE</text>
+      <circle class="dot" cx="520.0" cy="237.0" r="4.5"/><path class="ld" d="M520.0 237.0 H590.0"/>
+      <text x="604.0" y="231.0" class="k">LAYER 2</text><text x="604.0" y="255.0" class="v" style="font-size:17px">Saves wait on the phone, then send themselves</text></g>
+    <g class="plate p1"><path d="M80.0 125.0 L300 200 L300 216 L80.0 141.0Z" fill="#0a0e13"/><path d="M300 200 L520.0 125.0 L520.0 141.0 L300 216Z" fill="#151c24"/><path d="M300 50 L520.0 125.0 L300 200 L80.0 125.0Z" fill="url(#pl)" stroke="#5fb0e6" stroke-width="1.6"/><path d="M135.0 106.25 L355.0 181.25" stroke="#5fb0e622"/><path d="M190.0 87.5 L410.0 162.5" stroke="#5fb0e622"/><path d="M245.0 68.75 L465.0 143.75" stroke="#5fb0e622"/><path d="M245.0 181.25 L465.0 106.25" stroke="#5fb0e622"/><path d="M190.0 162.5 L410.0 87.5" stroke="#5fb0e622"/><path d="M135.0 143.75 L355.0 68.75" stroke="#5fb0e622"/>
+      <text x="300" y="131.0" text-anchor="middle" style="font-size:18px;font-weight:600;fill:#5fb0e6">FIELD APP</text>
+      <circle class="dot" cx="520.0" cy="125.0" r="4.5"/><path class="ld" d="M520.0 125.0 H590.0"/>
+      <text x="604.0" y="119.0" class="k">LAYER 1</text><text x="604.0" y="143.0" class="v" style="font-size:17px">Log welds from any phone</text></g>
+  </svg>
+</div></section>
+
+<section class="band" id="specs"><div class="in">
+  <h2>Tech specs</h2>
+  <p class="lead">What's under the hood.</p>
+  <div class="specs">
+    <div class="spec"><h3>Field app</h3><p><b>Any phone, tablet or computer.</b> Opens in the browser and saves to the home screen like an app. Nothing to install from an app store.</p></div>
+    <div class="spec"><h3>No signal</h3><p><b>Keeps working in dead zones.</b> Weld saves wait on the phone, survive closing the app, and send themselves when signal comes back.</p></div>
+    <div class="spec"><h3>Weld IDs</h3><p><b>Your numbering.</b> Area style (NW-001) or ISO-sheet style (S20-W-150). Repairs get their own ID (NW-001-R1) and their own X-ray.</p></div>
+    <div class="spec"><h3>X-ray rules</h3><p><b>10% per welder per day, or per pipe size.</b> Tracks shots owed, rejects and re-shoots. Optional progressive X-ray: 2 more shots per reject.</p></div>
+    <div class="spec"><h3>AI readers</h3><p><b>X-ray reports and packing slips, from a photo or PDF.</b> Readings line up with your welds in seconds, and nothing saves until a person checks it.</p></div>
+    <div class="spec"><h3>Turnover</h3><p><b>One clickable PDF for the whole job.</b> Tested with 710 ISO sheets and 4,500+ welds in a single package, built in seconds on a computer.</p></div>
+    <div class="spec"><h3>Welder quals</h3><p><b>WPQs with the 6-month continuity rule.</b> Process, position, pipe size range and WPS, with a warning before an unqualified weld is logged.</p></div>
+    <div class="spec"><h3>Access</h3><p><b>Six roles:</b> owner, admin, foreman, crew, material and viewer. Each company is sealed off from every other at the database level.</p></div>
+    <div class="spec"><h3>Records</h3><p><b>Every change kept.</b> Who changed a weld and when, plus a full-job Excel export whenever you want your own copy.</p></div>
+    <div class="spec"><h3>Your brand</h3><p><b>Your company's logo</b> on every screen your crew sees, and your own sign-in for each person.</p></div>
+  </div>
+</div></section>
+<section class="band steps" id="how"><div class="in">
+  <h2>How it works</h2>
+  <p class="lead">You don't need an IT department. Fire Creek sets it up, trains your people and stays with you through turnover.</p>
+  <ol>
+    <li><h3>Assess</h3><p>We look at how you track welds and material today.</p></li>
+    <li><h3>Set up</h3><p>We load your project, ISOs, line list and welders into the system.</p></li>
+    <li><h3>Train</h3><p>We train your foremen and crews on site, in plain language.</p></li>
+    <li><h3>Support</h3><p>We stay on call through the job and help with the turnover records.</p></li>
+  </ol>
+</div></section>
+
+<section class="band about" id="about"><div class="in grid">
+  <div>
+    <h2>Built in the field, not in an office</h2>
+    <p class="lead">Fire Creek Weld Tracking was built by Gabriel Ortiz, a weld superintendent and Certified Welding Inspector with over a decade in oil and gas piping and pipeline construction.</p>
+    <p class="lead">He's a rig welder and fabricator who has run large projects and supervised crews of 40+ welders, so the app is designed around how crews actually work: big buttons, fast logging, and no signal needed to keep going.</p>
+  </div>
+  <div class="facts">
+    <div class="fact"><b>10+</b><span>years in oil and gas piping and pipeline</span></div>
+    <div class="fact"><b>40+</b><span>welders supervised on one crew</span></div>
+    <div class="fact"><b>7,000+</b><span>welds on the industrial piping project it runs on today</span></div>
+    <div class="fact"><b>90</b><span>people on that project's crew, across the trades</span></div>
+  </div>
+</div></section>
+
+<section class="band about field" aria-label="Photos from the field"><div class="in">
+  <div class="ph">
+    <figure><img src="field1.webp" alt="Two welders under a pipe in a bell hole, sparks flying from the root pass" loading="lazy"></figure>
+    <figure><img src="field2.webp" alt="Two welders lying in the dirt, welding the bottom of a coated pipeline joint" loading="lazy"></figure>
+    <figure><img src="field3.webp" alt="A welder kneeling on the right-of-way welding a coated pipeline, with a welding rig and umbrella behind him" loading="lazy"></figure>
+  </div>
+</div></section>
+
+<section class="band svc" id="services"><div class="in">
+  <h2>What Fire Creek does</h2>
+  <p class="lead">For pipeline, industrial piping and fabrication contractors, especially small and mid-size outfits still running on paper or Excel.</p>
+  <div class="cards">
+    <div class="card"><h3>Weld &amp; material tracking</h3><p>Fire Creek Weld Tracking set up for your job, with your company's own logo, your crews trained, and support through turnover.</p></div>
+    <div class="card"><h3>Rig welding</h3><p>Combo welding (stick, TIG and MIG) for pipeline, piping and fabrication work.</p></div>
+  </div>
+</div></section>
+
+<section class="band contact" id="contact"><div class="in">
+  <h2>Let's talk about your next job</h2>
+  <p class="lead">Call or email Gabe to see the app on a demo job and talk through what your crew needs.</p>
+  <div class="cta"><a class="btn fire" href="tel:+15759977738">Call 575-997-7738</a><a class="btn ghost" href="mailto:gortiz@firecreekservice.com">Email gortiz@firecreekservice.com</a></div>
+  <p class="plain">Gabriel Ortiz, Owner · Fire Creek Services LLC · 575-997-7738 · gortiz@firecreekservice.com</p>
+</div></section>
+
+<footer><span>© 2026 Fire Creek Services LLC</span><span>Rig welding · Weld &amp; material tracking</span><a href="https://weld.firecreekservice.com">Customer sign-in</a></footer>
+
+<script>
+{
+  const I={log:'<path d="M4 20h16M6 16l8-8 4 4-8 8H6z"/><path d="M14 8l2-2 4 4-2 2"/>',heat:'<path d="M12 3c2 4 6 6 6 11a6 6 0 0 1-12 0c0-3 2-5 3-7 1 2 2 3 3 3 0-3-1-5 0-7z"/>',xray:'<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M8 12h8M12 8v8"/>',map:'<path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3z"/><path d="M9 3v15M15 6v15"/>',hydro:'<path d="M12 3s6 7 6 11a6 6 0 0 1-12 0c0-4 6-11 6-11z"/><path d="M9 15a3 3 0 0 0 3 3"/>',signal:'<path d="M2 9a15 15 0 0 1 20 0M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0"/><path d="M3 3l18 18"/>',quals:'<circle cx="12" cy="9" r="5"/><path d="M8.5 13.5 7 21l5-3 5 3-1.5-7.5"/>',rev:'<path d="M4 4h10l6 6v10H4z"/><path d="M14 4v6h6M8 15h8M8 18h5"/>',team:'<circle cx="8" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M2 20c0-3 3-5 6-5s6 2 6 5M14 20c0-2 1.5-4 4-4s4 2 4 4"/>'};
+  const F=[
+    ['log','Log welds in seconds','Weld ID, welder stencil and heat numbers from the phone. Or type a whole day at once: "PL 1 through 12, EA5605."'],
+    ['map','Live weld map','What\'s welded, what\'s left and what\'s on hold, by area and by ISO sheet, with weld inches and welder footage.'],
+    ['xray','X-ray tracking','Shots owed by welder and day, rejects, repairs (NW-001-R1) and re-shoots, with an AI reader for the X-ray company\'s reports.'],
+    ['heat','Material traceability','Heat numbers from the packing slip to the installed weld. Snap the slip and the app fills it in.'],
+    ['hydro','Hydrotest packages','Packages built by line. The app tells you when a package is ready: every weld welded, accepted and repaired.'],
+    ['quals','Welder qualifications','WPQs on file with the 6-month continuity rule. The app warns you before a lapsed welder logs a weld.'],
+    ['rev','ISO revisions','When a rev comes in, see which welds it touches and hold them until they\'re reviewed.'],
+    ['signal','Works with no signal','Log welds in a dead zone. They wait on the phone and send themselves when signal comes back.'],
+    ['team','Your company, your people','Your logo, your crews, and the right access for each: owner, admin, foreman, crew, material, viewer.']
+  ];
+  const xs=document.querySelectorAll('.xp');const xo=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){e.target.classList.add('exploded');xo.unobserve(e.target);}},{threshold:.35});xs.forEach(x=>xo.observe(x));
+  document.getElementById('featCards').innerHTML=F.map(([i,t,d])=>`<div class="card"><div class="ico"><svg viewBox="0 0 24 24">${I[i]}</svg></div><h3>${t}</h3><p>${d}</p></div>`).join('');
+}
+</script>
+</body>
+</html>
